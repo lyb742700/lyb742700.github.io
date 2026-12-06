@@ -14,6 +14,13 @@ const translations = {
     bbq3: "숙소 구입 시 25,000원 (당일 오전 예약 필수)",
     bbq4: "이용 시간 : 오후 4시 – 오후 10시",
 
+    GamguelTitle: "감귤따기 체험",
+    Gamguel1: "노지 감귤,한라봉 따기 체험 : 11월 중 - 1월 말",
+    Gamguel2: "감귤체험 가격 : 숙박시 입장료 무료, 3Kg - 10000원",
+    Gamguel3: "한라봉 따기 체험 : 3Kg - 변동",
+    Gamguel4: "종이봉투, 가위, 체험방법 설명서 제공",
+    Gamguel5: "진주헌 내 다양한 포토존 이용가능",
+
     facilityTitle: "기타 편의시설",
     fac1: "전용 주차장",
     fac2: "전용 테라스",
@@ -55,6 +62,13 @@ const translations = {
     bbq2: "Bring your own equipment allowed",
     bbq3: "25,000 KRW (Reservation required in the morning)",
     bbq4: "Hours: 4:00 PM – 10:00 PM",
+
+    GamguelTitle: "Tangerine Picking Experience",
+    Gamguel1: "Outdoor Tangerine & Hallabong Picking: Mid-November – Late January",
+    Gamguel2: "Tangerine Picking Price: Free admission for overnight guests, 3kg – 10,000 KRW",
+    Gamguel3: "Hallabong Picking Price: 3kg – Varies (Market price)",
+    Gamguel4: "Paper bags, scissors, and instruction guide provided",
+    Gamguel5: "Access to various photo zones within Jinjuheon",
 
     facilityTitle: "Amenities",
     fac1: "Private Parking",
@@ -98,6 +112,13 @@ const translations = {
     bbq3: "25 000 KRW (Réservation requise le matin)",
     bbq4: "Heures: 16h00 – 22h00",
 
+    GamguelTitle: "Cueillette de mandarines",
+    Gamguel1: "Cueillette de mandarines et de hallabong en plein air : mi-novembre – fin janvier",
+    Gamguel2: "Tarif cueillette de mandarines : entrée gratuite pour les clients hébergés, 3 kg – 10 000 KRW",
+    Gamguel3: "Tarif cueillette de hallabong : 3 kg – Variable (selon le cours du jour)",
+    Gamguel4: "Sacs en papier, ciseaux et guide explicatif fournis",
+    Gamguel5: "Accès libre aux différents espaces photos au sein de Jinjuheon",
+
     facilityTitle: "Équipements",
     fac1: "Parking privé",
     fac2: "Terrasse privée",
@@ -139,6 +160,13 @@ const translations = {
     bbq2: "可自备烧烤工具",
     bbq3: "25,000韩元（需当天上午预约）",
     bbq4: "使用时间：16:00 – 22:00",
+
+    GamguelTitle: "采摘柑橘体验",
+    Gamguel1: "露天柑橘、汉拿峰采摘体验：11月中旬 - 1月底",
+    Gamguel2: "柑橘体验价格：住宿客人免门票，3公斤 - 10,000韩元",
+    Gamguel3: "汉拿峰采摘体验：3公斤 - 价格浮动（时价）",
+    Gamguel4: "提供纸袋、剪刀及体验方法说明书",
+    Gamguel5: "可使用珍珠轩内的多个拍照打卡区",
 
     facilityTitle: "便利设施",
     fac1: "专用停车场",
