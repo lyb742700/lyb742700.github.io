@@ -11,7 +11,7 @@ const translations = {
     bbqDesc: "야외 바비큐 마당을 이용하실 수 있습니다.<br>안전을 위해 바람이 부는 날에는 이용이 제한될 수 있습니다.",
     bbq1: "숯 + 그릴 + 토치 1세트",
     bbq2: "개별 준비 사용 가능",
-    bbq3: "숙소 구입 시 20,000원 (당일 오전 예약 필수)",
+    bbq3: "숙소 구입 시 25,000원 (당일 오전 예약 필수)",
     bbq4: "이용 시간 : 오후 4시 – 오후 10시",
 
     facilityTitle: "기타 편의시설",
@@ -53,7 +53,7 @@ const translations = {
     bbqDesc: "Outdoor BBQ area is available.<br>Usage may be restricted on windy days for safety.",
     bbq1: "Charcoal + Grill + Torch Set",
     bbq2: "Bring your own equipment allowed",
-    bbq3: "20,000 KRW (Reservation required in the morning)",
+    bbq3: "25,000 KRW (Reservation required in the morning)",
     bbq4: "Hours: 4:00 PM – 10:00 PM",
 
     facilityTitle: "Amenities",
@@ -95,7 +95,7 @@ const translations = {
     bbqDesc: "Un espace barbecue extérieur est disponible.<br>L'utilisation peut être limitée en cas de vent fort.",
     bbq1: "Charbon + Grill + Torche",
     bbq2: "Équipement personnel autorisé",
-    bbq3: "20 000 KRW (Réservation requise le matin)",
+    bbq3: "25 000 KRW (Réservation requise le matin)",
     bbq4: "Heures: 16h00 – 22h00",
 
     facilityTitle: "Équipements",
@@ -137,7 +137,7 @@ const translations = {
     bbqDesc: "提供户外烧烤区。<br>为安全起见，大风天气可能限制使用。",
     bbq1: "木炭 + 烧烤架 + 喷枪",
     bbq2: "可自备烧烤工具",
-    bbq3: "20,000韩元（需当天上午预约）",
+    bbq3: "25,000韩元（需当天上午预约）",
     bbq4: "使用时间：16:00 – 22:00",
 
     facilityTitle: "便利设施",
